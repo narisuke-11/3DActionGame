@@ -1,0 +1,11 @@
+﻿  enemy.cpp
+  player.cpp
+  C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\dinput.h: DIRECTINPUT_VERSION undefined. Defaulting to version 0x0800
+  WallScene.cpp
+  C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\dinput.h: DIRECTINPUT_VERSION undefined. Defaulting to version 0x0800
+  コード生成しています。
+  4 of 5714 functions (<0.1%) were compiled, the rest were copied from previous compilation.
+    1 functions were new in current compilation
+    19 functions had inline decision re-evaluated but remain unchanged
+  コード生成が終了しました。
+  syusyokusakuhin.vcxproj -> C:\Users\nori0\Downloads\就職作品\syusyokusakuhin\x64\Release\syusyokusakuhin.exe
